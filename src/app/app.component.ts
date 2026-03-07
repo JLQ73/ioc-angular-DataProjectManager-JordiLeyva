@@ -10,4 +10,10 @@ import { RouterOutlet } from '@angular/router';
 })
 export class AppComponent {
   title = 'ioc-angular-DataProjectManager-JordiLeyva';
+
+  constructor() {
+    console.log('Data Project Manager - Jordi Leyva - app arrencada correctament');
+  }
 }
+
+
