@@ -1,6 +1,32 @@
+
 # IocAngularDataProjectManagerJordiLeyva
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
+
+## Project name
+DATA PROJECT MANAGER 
+
+## Author
+Jordi Leyva 
+
+## Description
+Aplicatiu per a la gestió de documentació tècnica i el manteniment de projectes diversos organitzats per categories.
+
+## Technical Stack
+Angular CLI: 18.2.21
+Node: 20.20.1
+Package Manager npm: 10.8.2
+OS: Lixux x64
+
+## Requirements
+Architecture: Standalone
+Routing: Yes
+Style: SCSS
+SSR: No
+
+
+
+## ######################################################
 
 ## Development server
 
