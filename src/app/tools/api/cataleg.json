@@ -1,0 +1,34 @@
+{
+  "elements": [
+    {
+      "id": "1",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "2",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "3",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    }
+  ]
+}

@@ -5,7 +5,24 @@ import { LlistaDataStorageComponent } from './components/llista-data-storage/lli
 import { DADES } from './mocks/dades-mock';
 import { dataStorage } from './models/dataStorage.model';
 import { BarraCercaDataStorageComponent } from './components/barra-cerca-data-storage/barra-cerca-data-storage.component';
+import { CatalegPageComponent } from './pages/cataleg-page/cataleg-page.component';
 
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [CatalegPageComponent],
+  template: `<app-cataleg-page />`,
+  styles: [`
+    :host {
+      display: block;
+      min-height: 100vh;
+      background-color: #f5f5f5;
+    }
+  `]
+})
+export class AppComponent {}
+
+/*
 @Component({
   selector: 'app-root',
   standalone: true,
@@ -104,4 +121,6 @@ export class AppComponent {
       this.carregant = false;
     }, 500);
   }
+    
 }
+*/
