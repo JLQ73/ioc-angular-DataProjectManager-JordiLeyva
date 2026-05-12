@@ -28,26 +28,28 @@
     </div>
 
     <!-- Llistat d'elements -->
-    <div class="elements-grid" *ngIf="elementService.elements().length > 0">
-      <div class="element-card" *ngFor="let element of elementService.elements()">
-        <img [src]="element.imatgeUrl" [alt]="element.titol" class="element-imatge">
-         
-    <button class="btn-preferit"[class.actiu]="preferitsService.esPreferit(element.id)"(click)="togglePreferit(element)"> {{ preferitsService.esPreferit(element.id) ? '★' : '☆' }}</button>
-
-        <div class="element-info">
-          <h3 class="element-nom">{{ element.titol }}</h3>
-          <p class="element-categoria">{{ element.categoria }}</p>
-          <p class="element-descripcio">{{ element.descripcio }}</p>
-          <div class="element-footer">
-            <span class="element-preu">{{ element.preu | number:'1.2-2' }}€</span>
-            <span class="element-stock" [class.baix-stock]="element.unitats < 20">
-              Stock: {{ element.unitats }}
-            </span>
-          </div>
-        </div>
+    <cdk-virtual-scroll-viewport itemSize="360" style="height: 720px; overflow-y: auto;" *ngIf="elementService.elements().length > 0">
+  <div class="element-card" *cdkVirtualFor="let element of elementService.elements()">
+    <img [src]="element.imatgeUrl" [alt]="element.titol" class="element-imatge">
+    <button class="btn-preferit"
+      [class.actiu]="preferitsService.esPreferit(element.id)"
+      (click)="togglePreferit(element)">
+      {{ preferitsService.esPreferit(element.id) ? '★' : '☆' }}
+    </button>
+    <div class="element-info">
+      <h3 class="element-nom">{{ element.titol }}</h3>
+      <p class="element-categoria">{{ element.categoria }}</p>
+      <p class="element-descripcio">{{ element.descripcio }}</p>
+      <div class="element-footer">
+        <span class="element-preu">{{ element.preu | number:'1.2-2' }}€</span>
+        <span class="element-stock" [class.baix-stock]="element.unitats < 20">
+          Stock: {{ element.unitats }}
+        </span>
       </div>
+      <a [routerLink]="['/detall', element.id]" class="btn-detall">Veure detall</a>
     </div>
   </div>
+</cdk-virtual-scroll-viewport>
 
   <!-- Estat: Inicial (no s'ha carregat res encara) -->
   <div class="estat-inicial" *ngIf="elementService.estat() === 'inicial'">

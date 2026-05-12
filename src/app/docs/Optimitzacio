@@ -1,0 +1,17 @@
+# Optimització de rendiment
+
+## ChangeDetectionStrategy.OnPush
+
+| Component | Motiu |
+|-----------|-------|
+| `TargetaDataStorageComponent` | Component presentacional que només rep dades via @Input() |
+| `DetallComponent` | Les dades no canvien un cop carregades |
+| `LlistaDataStorageComponent` | Rep la llista via @Input(), no modifica estat |
+
+## Virtualització
+
+- **Directiva:** `*cdkVirtualFor` amb `cdk-virtual-scroll-viewport`
+- **itemSize:** `360px`
+- **Altura viewport:** `720px`
+- **Nombre d'elements:** 50
+- **Component:** `cataleg-page.component.html`

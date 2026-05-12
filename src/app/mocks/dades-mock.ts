@@ -1,4 +1,6 @@
-import  {dataStorage} from '../models/dataStorage.model';
+import { dataStorage } from '../models/dataStorage.model';
+
+
 
 export const DADES: dataStorage[] = [
     {

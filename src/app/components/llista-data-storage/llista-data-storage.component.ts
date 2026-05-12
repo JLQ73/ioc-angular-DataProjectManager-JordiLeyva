@@ -1,51 +1,46 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input,ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { ScrollingModule } from '@angular/cdk/scrolling';
 import { TargetaDataStorageComponent } from '../targeta-data-storage/targeta-data-storage.component';
 import { dataStorage } from '../../models/dataStorage.model';
 
 @Component({
   selector: 'app-llista-data-storage',
   standalone: true,
-  imports: [CommonModule, TargetaDataStorageComponent],
+  //ChangeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [CommonModule, TargetaDataStorageComponent, ScrollingModule],
   template: `
     <section class="llistat" aria-label="Llistat d'elements">
       <div *ngIf="dataStorages.length === 0" class="missatge-buit">
         <p>No hi ha elements disponibles</p>
       </div>
 
-      <div *ngIf="dataStorages.length > 0" class="graella">
-        <app-targeta-data-storage *ngFor="let dataStorage of dataStorages; trackBy: trackById" [dataStorage]="dataStorage">
+      <cdk-virtual-scroll-viewport itemSize="360" style="height: 720px; overflow-y: auto;" class="viewport">
+        <app-targeta-data-storage
+          *cdkVirtualFor="let dataStorage of dataStorages; trackBy: trackById"
+          [dataStorage]="dataStorage">
         </app-targeta-data-storage>
-      </div>
-    </section>
+      </cdk-virtual-scroll-viewport>
+      </section>
   `,
   styles: [`
-    .llistat {
-      width: 100%;
-    }
-    .graella {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 24px;
-      padding: 24px 0;
-    }
-    .missatge-buit {
-      text-align: center;
-      padding: 60px 20px;
-      color: #666;
-    }
-    .missatge-buit p {
-      font-size: 1.1rem;
-      margin: 0;
-    }
-
-    @media (max-width: 768px) {
-      .graella {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
-    }
-  `]
+  .llistat { width: 50%; }
+  .viewport {
+    width: 100%;
+    height: 360px;
+   /* overflow-y: auto;  /* ← important! */
+  }
+  app-targeta-data-storage {
+    display: block;
+    margin-bottom: 16px;
+    height: 362px;     /* ← alçada fixa de cada targeta */
+  }
+  .missatge-buit {
+    text-align: center;
+    padding: 60px 20px;
+    color: #666;
+  }
+`]
 })
 export class LlistaDataStorageComponent {
   @Input({ required: true }) dataStorages: dataStorage[] = [];

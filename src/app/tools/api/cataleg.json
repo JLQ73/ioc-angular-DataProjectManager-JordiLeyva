@@ -29,6 +29,529 @@
       "imatge": "https://picsum.photos/300/200?random=3",
       "popular": true,
       "stock": 60
+    },
+     {
+      "id": "4",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "5",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "6",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "7",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "8",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "9",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "10",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "11",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "12",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "13",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "14",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "15",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "16",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "17",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "18",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "19",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "20",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "21",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+        {
+      "id": "22",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "23",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "24",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "25",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "26",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "27",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "28",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "29",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "30",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "31",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "32",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "33",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "34",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "35",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "36",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "37",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "38",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "39",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "40",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "41",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "42",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+    {
+      "id": "43",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "44",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "45",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "46",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "47",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "48",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "49",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "50",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "51",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "52",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
+    },
+     {
+      "id": "53",
+      "nom": "Projecte Web",
+      "descripcio": "Desenvolupament d'una web corporativa",
+      "categoria": "Desenvolupament",
+      "preu": 5000,
+      "imatge": "https://picsum.photos/300/200?random=1",
+      "popular": true,
+      "stock": 3
+    },
+    {
+      "id": "54",
+      "nom": "App Mòbil",
+      "descripcio": "Aplicació mòbil per a iOS i Android",
+      "categoria": "Mòbil",
+      "preu": 8000,
+      "imatge": "https://picsum.photos/300/200?random=2",
+      "popular": true,
+      "stock": 5
+    },
+    {
+      "id": "55",
+      "nom": "Consultoría IT",
+      "descripcio": "Assessorament tecnològic per a empreses",
+      "categoria": "Consultoría",
+      "preu": 2000,
+      "imatge": "https://picsum.photos/300/200?random=3",
+      "popular": true,
+      "stock": 60
     }
+ 
+    
+
   ]
 }

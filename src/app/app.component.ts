@@ -1,17 +1,15 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { RouterOutlet } from '@angular/router';
-import { LlistaDataStorageComponent } from './components/llista-data-storage/llista-data-storage.component';
-import { DADES } from './mocks/dades-mock';
-import { dataStorage } from './models/dataStorage.model';
-import { BarraCercaDataStorageComponent } from './components/barra-cerca-data-storage/barra-cerca-data-storage.component';
-import { CatalegPageComponent } from './pages/cataleg-page/cataleg-page.component';
+import { NavComponent } from './components/nav/nav.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CatalegPageComponent],
-  template: `<app-cataleg-page />`,
+  imports: [RouterOutlet, NavComponent],
+  template: `
+    <app-nav></app-nav>
+    <router-outlet></router-outlet>
+  `,
   styles: [`
     :host {
       display: block;
@@ -20,8 +18,9 @@ import { CatalegPageComponent } from './pages/cataleg-page/cataleg-page.componen
     }
   `]
 })
-export class AppComponent {}
-
+export class AppComponent {
+  title = 'data-storage';
+}
 /*
 @Component({
   selector: 'app-root',

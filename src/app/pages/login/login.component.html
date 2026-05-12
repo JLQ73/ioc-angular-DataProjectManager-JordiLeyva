@@ -1,0 +1,17 @@
+<div class="login">
+  <h2>Iniciar sessió</h2>
+  
+  <div class="error" *ngIf="error">{{ error }}</div>
+
+  <div class="camp">
+    <label>Email</label>
+    <input type="email" [(ngModel)]="email" placeholder="admin@test.com">
+  </div>
+
+  <div class="camp">
+    <label>Contrasenya</label>
+    <input type="password" [(ngModel)]="contrasenya" placeholder="1234">
+  </div>
+
+  <button (click)="enviar()">Iniciar sessió</button>
+</div>

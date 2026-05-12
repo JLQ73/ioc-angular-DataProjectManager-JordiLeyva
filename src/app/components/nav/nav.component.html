@@ -1,0 +1,15 @@
+<nav>
+  <a routerLink="/cataleg" routerLinkActive="active">Catàleg</a>
+  <a routerLink="/cerca" routerLinkActive="active">Cerca</a>
+  <a routerLink="/preferits" routerLinkActive="active">Preferits</a>
+
+  <div class="auth">
+    <ng-container *ngIf="usuari$ | async as usuari; else noAutenticat">
+      <span class="nom-usuari">{{ usuari.nom }}</span>
+      <button (click)="logout()">Tancar sessió</button>
+    </ng-container>
+    <ng-template #noAutenticat>
+      <a routerLink="/login" routerLinkActive="active">Iniciar sessió</a>
+    </ng-template>
+  </div>
+</nav>
